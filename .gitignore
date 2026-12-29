@@ -1,0 +1,21 @@
+# Local SQLite database (contains visitor records)
+visitors.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Environment variables
+.env
+.env.*
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
